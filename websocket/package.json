@@ -1,0 +1,17 @@
+{
+  "name": "usdt-websocket",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node local.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "^8.18.3",
+    "socket.io-client": "^4.8.1"
+  }
+}
